@@ -1,6 +1,7 @@
 # 📊 DataPulse 2026 — Data Analitika və BI Ekosistemi
 
-![DataPulse 2026 Dashboard](datapulse_2026.png)
+![DataPulse 2026 Dashboard]![DataPulse 2026 Dashboard](1797824895905.jpg)
+
 
 ## 📌 Layihə Haqqında
 Bu layihə **114 ölkədən 32.450 data mütəxəssisinin** iştirak etdiyi qlobal sorğu göstəriciləri əsasında hazırlanmış **9 panelli** analitik hesabatdır.
